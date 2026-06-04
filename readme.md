@@ -97,7 +97,7 @@ The model scores **0.1515** compared to the competition high of **0.2547**, a ga
 .
 ├── RetinaNet.ipynb                   # Main notebook
 ├── requirements.txt                  # Python dependencies
-├── roc_curve.png                     # ROC curve comparison chart
+├── assets/roc_curve.png              # ROC curve comparison chart
 ├── best_retinanet.pt                 # Saved model weights (generated after training)
 ├── nn_extracted_features.csv         # ResNet50 feature vectors (generated)
 ├── traditional_extracted_features.csv# GLCM feature vectors (generated)

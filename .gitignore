@@ -10,8 +10,8 @@
 *.jpg
 *.jpeg
 *.png
-!assets/
-!images/
+!assets/*.png
+!images/*.png
 
 # Ignore Python cache
 __pycache__/
