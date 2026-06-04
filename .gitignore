@@ -1,0 +1,18 @@
+# Ignore model weights
+*.pt
+*.pth
+
+# Ignore Kaggle submission files
+*.csv
+
+# Ignore image datasets and DICOMs
+*.dcm
+*.jpg
+*.jpeg
+*.png
+!assets/
+!images/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
